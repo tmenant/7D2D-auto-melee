@@ -1,11 +1,12 @@
-/ignore
-/build
-/obj
-
 /.vscode
 /.vs
+/ignore
+/build
 
-*.zip
+/**/obj
+/**/bin
+
 *.dll
 *.pdb
-*.sln
+*.zip
+*.pyc

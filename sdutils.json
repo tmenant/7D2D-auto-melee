@@ -1,6 +1,6 @@
 {
     "name": "auto-melee",
-    "csproj": "auto-melee.csproj",
+    "csproj": "AutoMelee/auto-melee.csproj",
     "include": [
         "ModInfo.xml",
         "ModConfig.cfg"
